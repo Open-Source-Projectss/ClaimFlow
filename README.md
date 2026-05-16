@@ -294,13 +294,4 @@ We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guid
 
 ## License
 
-MIT License - see [LICENSE](LICENSE) for details.
-
-## Support
-
-- Issues: [GitHub Issues](https://github.com/claimflow/claimflow/issues)
-- Email: support@claimflow.io
-
----
-
-Built with ❤️ for healthcare innovation
+MIT 
